@@ -50,6 +50,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[DeepMotion](https://www.deepmotion.com/)** | AI motion capture and animation platform used for realistic player movement analysis in eSports. | Freemium (Paid plans from $9/mo billed annually) | 3 credits/mo, 1 download/mo, up to 10-second clip length. | ~$4.3M Valuation / $1.4M ARR |
 | **[Digiqt Community Agent](https://digiqt.com/)** | AI agent for community management and fan engagement in eSports organizations. | Custom / Project-based | No free tier (Free 15-minute consultation available). | ~$3.0M Valuation (Est. Revenue ₹3.94 Cr) |
 | **[Theta Technolabs Analytics Agent](https://thetatechnolabs.com/)** | Specialized AI for performance analytics and strategic decision support. | Custom / Project-based | No free tier (Requires custom integration consultation). | ~$1.0M Valuation (Est. Revenue ~$134K) |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | Freemium | Freemium | - |
 
 
 ## Open-Source GitHub Projects
